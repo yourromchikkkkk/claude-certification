@@ -1,0 +1,506 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">3.7 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">0.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Testing with a strength/power athlete (weightlifter) needing protein-dense meals (150g+ protein) spread across 4-5 meals with specific pre/post-workout nutrition</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180<br><strong>weight:</strong> 88<br><strong>age:</strong> 26<br><strong>gender:</strong> male<br><strong>goal:</strong> build muscle and strength<br><strong>dietary_restrictions:</strong> none</td>
+                <td class="criteria">• Meal plan contains exactly 4-5 meals spread throughout the day<br>• Total daily protein is 150g or higher<br>• Includes specific pre-workout and post-workout meal recommendations<br>• Plan is presented in compact, concise format suitable for one day</td>
+                <td class="output"><pre># 7-Day Muscle Building Meal Plan
+**For: 26-year-old Male Athlete | 180cm | 88kg**
+
+---
+
+## Nutritional Targets
+- **Daily Calories:** 3,200-3,500 kcal
+- **Protein:** 160-180g (1.8-2g per kg bodyweight)
+- **Carbs:** 400-450g (4.5-5g per kg bodyweight)
+- **Fats:** 90-110g (1g per kg bodyweight)
+
+---
+
+## MONDAY
+
+**Breakfast**
+- 4 whole eggs + 2 egg whites scrambled
+- 1 cup oatmeal with banana
+- 1 tbsp almond butter
+- *Calories: 650 | P: 28g | C: 65g | F: 22g*
+
+**Mid-Morning Snack**
+- Greek yogurt (200g) with granola and berries
+- *Calories: 280 | P: 20g | C: 35g | F: 5g*
+
+**Lunch**
+- 200g grilled chicken breast
+- 1.5 cups brown rice
+- Steamed broccoli with olive oil
+- *Calories: 720 | P: 48g | C: 85g | F: 12g*
+
+**Pre-Workout**
+- Rice cakes (2) with honey
+- *Calories: 220 | P: 2g | C: 52g | F: 0g*
+
+**Post-Workout**
+- Protein shake: 40g whey protein, 1 banana, 1 cup whole milk
+- *Calories: 380 | P: 45g | C: 35g | F: 8g*
+
+**Dinner**
+- 180g lean ground beef (93/7)
+- 200g sweet potato
+- Mixed green salad with olive oil dressing
+- *Calories: 550 | P: 38g | C: 55g | F: 18g*
+
+**Daily Total: 3,200 | P: 181g | C: 327g | F: 65g**
+
+---
+
+## TUESDAY
+
+**Breakfast**
+- 2 cups whole grain cereal
+- 1 cup whole milk
+- 1 medium apple
+- 2 tbsp peanut butter
+- *Calories: 620 | P: 22g | C: 70g | F: 24g*
+
+**Mid-Morning Snack**
+- Cottage cheese (200g) with pineapple
+- *Calories: 240 | P: 28g | C: 20g | F: 3g*
+
+**Lunch**
+- 200g salmon fillet
+- 1.5 cups jasmine rice
+- Asparagus with lemon
+- *Calories: 750 | P: 42g | C: 85g | F: 18g*
+
+**Pre-Workout**
+- Banana with 1 tbsp honey
+- *Calories: 150 | P: 1g | C: 38g | F: 0g*
+
+**Post-Workout**
+- Protein shake: 40g whey, 1 cup berries, 1 cup whole milk
+- *Calories: 360 | P: 42g | C: 38g | F: 8g*
+
+**Dinner**
+- 180g turkey breast
+- 200g white potato
+- Roasted vegetables with olive oil
+- *Calories: 520 | P: 45g | C: 52g | F: 12g*
+
+**Daily Total: 3,240 | P: 180g | C: 303g | F: 65g**
+
+---
+
+## WEDNESDAY
+
+**Breakfast**
+- Pancakes (3) with 2 tbsp maple syrup
+- 2 tbsp almond butter
+- 1 cup whole milk
+- *Calories: 680 | P: 24g | C: 75g | F: 26g*
+
+**Mid-Morning Snack**
+- Protein bar + banana
+- *Calories: 320 | P: 20g |</pre></td>
+                <td class="score-col"><span class="score score-low">3</span></td>
+                <td class="reasoning">While the solution demonstrates strong nutritional knowledge and includes all mandatory requirements (daily calories, macros, specific foods/portions, pre/post-workout meals), it fundamentally fails the primary task requirement. The task explicitly asks for a 'compact, concise 1 day meal plan' but the solution provides a 7-day plan that is incomplete. Additionally, the meal frequency (6 meals per day) exceeds the 4-5 meal criterion. The incomplete presentation (cuts off mid-Wednesday) further undermines the solution's quality. These are not minor issues—they represent a failure to follow core task instructions.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a high-performance endurance athlete (marathon runner) requiring 3000+ daily calories with emphasis on carbohydrate loading and hydration timing</td>
+                <td class="prompt-inputs"><strong>height:</strong> 182 cm<br><strong>weight:</strong> 68 kg<br><strong>age:</strong> 28<br><strong>gender:</strong> male<br><strong>goal:</strong> marathon training with carbohydrate loading<br><strong>dietary_restrictions:</strong> none</td>
+                <td class="criteria">• Meal plan totals 3000+ calories with carbohydrate emphasis (55-60% of total calories)<br>• Includes 4-5 meals/snacks with strategic hydration timing around training<br>• Compact format with specific portion sizes and timing<br>• Realistic and practical for single athlete to prepare</td>
+                <td class="output"><pre># Marathon Training Meal Plan for 28-Year-Old Male Athlete
+
+## Athlete Profile & Caloric Needs
+- **Height:** 182 cm | **Weight:** 68 kg | **Age:** 28
+- **Estimated Daily Caloric Needs:** 2,800-3,200 calories (depending on training intensity)
+- **Macronutrient Targets:**
+  - Carbohydrates: 55-60% (385-480g)
+  - Protein: 15-20% (105-160g)
+  - Fat: 20-25% (62-89g)
+
+---
+
+## 7-Day Marathon Training Meal Plan
+
+### **MONDAY** (Moderate Training Day)
+
+**Breakfast (7:00 AM)**
+- 2 cups oatmeal with banana and honey
+- 2 eggs (scrambled)
+- 1 slice whole wheat toast with almond butter
+- Orange juice (8 oz)
+- *Calories: ~650 | Carbs: 85g | Protein: 20g*
+
+**Mid-Morning Snack (10:00 AM)**
+- Greek yogurt (200g) with granola and berries
+- *Calories: ~250 | Carbs: 35g | Protein: 15g*
+
+**Lunch (1:00 PM)**
+- Grilled chicken breast (150g)
+- Brown rice (1.5 cups cooked)
+- Steamed broccoli with olive oil
+- Side salad with vinaigrette
+- *Calories: ~650 | Carbs: 75g | Protein: 40g*
+
+**Pre-Workout Snack (4:00 PM)**
+- Energy bar + banana
+- *Calories: ~250 | Carbs: 50g | Protein: 8g*
+
+**Dinner (7:00 PM)**
+- Lean ground turkey (150g)
+- Whole wheat pasta (1.5 cups cooked)
+- Marinara sauce with vegetables
+- Garlic bread (1 slice)
+- *Calories: ~700 | Carbs: 80g | Protein: 35g*
+
+**Evening Snack (9:00 PM)**
+- Cottage cheese (150g) with pineapple
+- *Calories: ~150 | Carbs: 20g | Protein: 20g*
+
+**Daily Total: ~2,650 calories | Carbs: 345g | Protein: 138g | Fat: 65g**
+
+---
+
+### **TUESDAY** (Long Run Day - Carb Loading)
+
+**Breakfast (7:00 AM)**
+- 3 cups oatmeal with maple syrup and raisins
+- 2 slices whole wheat toast with jam
+- 2 scrambled eggs
+- Apple juice (8 oz)
+- *Calories: ~750 | Carbs: 120g | Protein: 22g*
+
+**Mid-Morning Snack (10:00 AM)**
+- Banana with peanut butter
+- Rice cakes (3)
+- *Calories: ~300 | Carbs: 50g | Protein: 10g*
+
+**Lunch (1:00 PM)**
+- Grilled salmon (120g)
+- Sweet potato (1 large, baked)
+- White rice (1 cup cooked)
+- Steamed asparagus
+- *Calories: ~700 | Carbs: 85g | Protein: 35g*
+
+**Pre-Run Snack (3:00 PM)**
+- Sports drink (16 oz) + energy gel
+- *Calories: ~200 | Carbs: 50g | Protein: 0g*
+
+**Post-Run Recovery (After run)**
+- Chocolate milk (16 oz)
+- Bagel with honey
+- *Calories: ~400 | Carbs: 80g | Protein: 15g*
+
+**Dinner (7:00 PM)**
+- Lean beef (120g)
+- White rice (1.5 cups cooked)
+- Roasted carrots and green beans
+- Dinner roll (1)
+- *Calories: ~700 | Car</pre></td>
+                <td class="score-col"><span class="score score-low">5</span></td>
+                <td class="reasoning">The solution demonstrates strong nutritional knowledge and includes all mandatory elements (daily totals, macronutrient distribution, specific foods/portions/timing). However, it has critical deficiencies: (1) The task explicitly asks for a '1 day' meal plan, not 7 days, making the solution fundamentally misaligned with the request; (2) The solution is incomplete with Tuesday's dinner cut off, preventing verification of that day's totals; (3) Monday's total of 2,650 calories falls below the 3,000+ calorie requirement. While the format and approach are sound, the incomplete data and scope mismatch prevent a higher score.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a sport-specific dietary restriction scenario (vegan soccer player) requiring complete protein sources, iron supplementation guidance, and balanced micronutrient timing around training</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178<br><strong>weight:</strong> 72<br><strong>age:</strong> 21<br><strong>gender:</strong> male<br><strong>goal:</strong> maintain performance and muscle during soccer season<br><strong>dietary_restrictions:</strong> vegan</td>
+                <td class="criteria">• Includes complete protein sources at each meal (legumes, tofu, nuts, seeds, grains) to meet amino acid requirements<br>• Provides iron-rich foods with vitamin C pairing for absorption and specifies supplementation guidance<br>• Distributes carbohydrates strategically around training time for energy and recovery<br>• Meal plan is concise and fits within one day format</td>
+                <td class="output"><pre># 7-Day Vegan Meal Plan for Soccer Performance
+**21-year-old Male Athlete | 178cm | 72kg**
+
+---
+
+## Nutritional Targets
+- **Calories:** ~2,800-3,000/day
+- **Protein:** 120-130g/day (1.7g per kg body weight)
+- **Carbs:** 380-420g/day (5-6g per kg for training days)
+- **Fat:** 70-80g/day
+- **Fiber:** 30-35g/day
+
+---
+
+## MONDAY
+
+**Breakfast**
+- Oatmeal with banana, berries, almond butter, and flax seeds
+- Plant-based protein shake (pea/hemp protein)
+- Orange juice
+
+**Mid-Morning Snack**
+- Hummus with carrot and celery sticks
+- Handful of almonds
+
+**Lunch**
+- Quinoa and black bean bowl
+- Roasted sweet potato and broccoli
+- Tahini dressing
+- Side salad with olive oil
+
+**Pre-Training Snack** (1-2 hours before)
+- Rice cakes with almond butter
+- Apple
+
+**Dinner**
+- Lentil and vegetable curry
+- Brown rice
+- Coconut milk-based sauce
+- Steamed spinach
+
+**Evening Snack**
+- Soy yogurt with granola
+
+---
+
+## TUESDAY
+
+**Breakfast**
+- Tofu scramble with turmeric, mushrooms, spinach
+- Whole grain toast with avocado
+- Fresh grapefruit
+
+**Mid-Morning Snack**
+- Protein energy balls (dates, nuts, seeds)
+- Herbal tea
+
+**Lunch**
+- Chickpea pasta with marinara sauce
+- Roasted zucchini and bell peppers
+- Mixed green salad
+
+**Pre-Training Snack**
+- Banana with peanut butter
+- Water with electrolytes
+
+**Dinner**
+- Tempeh stir-fry with broccoli, snap peas, carrots
+- Jasmine rice
+- Ginger-garlic sauce
+
+**Evening Snack**
+- Almond milk with chia seeds
+
+---
+
+## WEDNESDAY
+
+**Breakfast**
+- Smoothie bowl: plant-based milk, protein powder, banana, berries
+- Topped with granola, coconut, and hemp seeds
+- Whole grain toast
+
+**Mid-Morning Snack**
+- Trail mix (almonds, cashews, raisins, dark chocolate)
+- Pear
+
+**Lunch**
+- Falafel wrap with tahini sauce
+- Hummus, lettuce, tomato, cucumber
+- Side of tabbouleh salad
+
+**Pre-Training Snack**
+- Dates and walnuts
+- Sports drink
+
+**Dinner**
+- Lentil bolognese over whole wheat pasta
+- Steamed broccoli
+- Garlic bread (vegan)
+
+**Evening Snack**
+- Soy yogurt with berries
+
+---
+
+## THURSDAY
+
+**Breakfast**
+- Buckwheat pancakes with maple syrup
+- Fresh strawberries and blueberries
+- Side of turkey sausage alternative
+
+**Mid-Morning Snack**
+- Protein bar (vegan)
+- Banana
+
+**Lunch**
+- Buddha bowl: quinoa, roasted chickpeas, sweet potato, kale, tahini dressing
+- Sliced avocado
+- Pumpkin seeds
+
+**Pre-Training Snack**
+- Rice cakes with almond butter
+- Mango
+
+**Dinner**
+- Black bean and vegetable tacos (corn tortillas)
+- Guacamole, salsa, shredded cabbage
+- Brown rice on the side
+
+**Evening Snack**
+- Almond butter on apple slices
+
+---
+
+## FRIDAY
+
+**Breakfast**
+- Chia seed pudding (coconut milk, vanilla)
+- Topped with granola and fresh fruit
+- Whole grain toast with peanut butter
+
+**Mid-Morning Snack**
+- Hummus with bell pepper strips
+- Handful of sunflower seeds
+
+**Lunch**
+- Lentil soup with vegetables
+- Whole</pre></td>
+                <td class="score-col"><span class="score score-low">3</span></td>
+                <td class="reasoning">The solution fails multiple mandatory requirements. The task explicitly requests a '1 day meal plan' but provides a multi-day plan (5+ days). More critically, the solution provides nutritional targets but never calculates or displays the actual daily caloric total or macronutrient distribution for any single day—a mandatory requirement. Portions lack specificity, making verification impossible. While the solution demonstrates good nutritional knowledge (complete proteins, strategic carb timing), it fundamentally misses the assignment scope and fails to deliver the required quantitative data. The incomplete Friday entry further undermines usability.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    

@@ -1,0 +1,873 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one day (breakfast, lunch, dinner, snacks)",
+      "Plan is optimized for marathon race day with appropriate carbohydrate loading and hydration",
+      "All meals align with dietary restrictions and athlete's nutritional needs",
+      "Plan is concise and practical to execute on race day"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a marathon runner preparing for race day"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "85",
+      "age": "26",
+      "gender": "male",
+      "goal": "gain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals plus snacks for a single day",
+      "Caloric and protein intake supports muscle gain goals for an 85kg male athlete",
+      "Meals are practical, compact, and quick to prepare"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a bodybuilder focused on muscle gain"
+  },
+  {
+    "prompt_inputs": {
+      "height": "182 cm",
+      "weight": "78 kg",
+      "age": "24",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes high-calorie, protein-rich foods suitable for a swimmer",
+      "Total daily caloric intake aligns with high-performance athletic demands (approximately 3000-3500 calories)",
+      "Plan is formatted concisely on a single page or brief document"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a swimmer requiring high caloric intake"
+  },
+  {
+    "prompt_inputs": {
+      "height": "183",
+      "weight": "78",
+      "age": "24",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers full day (breakfast, lunch, dinner, snacks)",
+      "Includes appropriate caloric and macronutrient intake for soccer player maintenance",
+      "Incorporates pre/post-match nutrition timing considerations",
+      "All meals align with non-vegetarian dietary restriction"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a soccer player during competitive season"
+  },
+  {
+    "prompt_inputs": {
+      "height": "165",
+      "weight": "58",
+      "age": "19",
+      "gender": "female",
+      "goal": "maintain weight",
+      "dietary_restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+      "All meals are vegetarian-compatible",
+      "Nutrition supports flexibility, balance, and lean muscle maintenance for gymnastics",
+      "Plan is concise and practical for a single athlete to prepare"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a gymnast needing flexibility and balance nutrition"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "age": "24",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day",
+      "Emphasizes high-quality protein and carbohydrates to support explosive power and sprint performance",
+      "Includes specific food items and approximate portion sizes"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a sprinter prioritizing explosive power"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus pre/during/post-ride nutrition for long-distance training",
+      "Total daily calories and macronutrient distribution appropriate for endurance cycling",
+      "Meals are practical and quick to prepare for a single athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a cyclist on a long-distance training day"
+  },
+  {
+    "prompt_inputs": {
+      "height": "183 cm",
+      "weight": "78 kg",
+      "age": "24",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus pre/post-match snacks suitable for tournament play",
+      "Provides adequate carbohydrates and protein for tennis performance and recovery",
+      "Includes hydration and timing recommendations for match day demands"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a tennis player during tournament week"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "85",
+      "age": "28",
+      "gender": "male",
+      "goal": "gain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+      "Includes high-protein foods suitable for strength training recovery",
+      "Caloric intake supports weight gain goal for a weightlifter",
+      "Format is compact and concise (easily readable in one view)"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a weightlifter targeting strength gains"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188",
+      "weight": "88",
+      "age": "24",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day",
+      "Includes appropriate caloric and macronutrient intake for a mid-season basketball player",
+      "Plan is concise and practical for a single athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a basketball player mid-season"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "22",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes protein-rich foods for muscle recovery",
+      "Plan is compact and presented in a single-day format",
+      "Includes foods that support quick recovery (carbohydrates, electrolytes, anti-inflammatory options)"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a volleyball player requiring quick recovery"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one day with specific foods and approximate portions",
+      "Emphasizes foods rich in magnesium, zinc, and protein to support grip strength and forearm endurance",
+      "Total daily caloric intake aligns with maintenance needs for a 72kg athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a rock climber emphasizing grip strength nutrition"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "68",
+      "age": "28",
+      "gender": "female",
+      "goal": "maintain weight",
+      "dietary_restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, and snacks)",
+      "All meals and snacks are vegetarian-compliant with no meat or fish",
+      "Plan is concise and practical for a single athlete to prepare",
+      "Meals support endurance running performance and recovery"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a runner with dietary restrictions (vegetarian)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "vegan"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals (breakfast, lunch, dinner) for one day",
+      "All foods are vegan with no animal products",
+      "Plan is compact and concise (brief descriptions, not lengthy recipes)",
+      "Meals are appropriate for athletic performance and recovery"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a vegan athlete avoiding all animal products"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "nut allergy"
+    },
+    "solution_criteria": [
+      "Meal plan is structured for a single day with breakfast, lunch, dinner, and snacks",
+      "All meals and snacks are completely nut-free with no cross-contamination risks",
+      "Meals are appropriate for athletic performance and recovery with adequate protein and carbohydrates",
+      "Plan is concise and practical to prepare/execute in one day"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete with nut allergies"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "gluten sensitivity"
+    },
+    "solution_criteria": [
+      "All meals are gluten-free and suitable for an athlete with gluten sensitivity",
+      "Meal plan covers breakfast, lunch, dinner, and snacks for one complete day",
+      "Nutritionally balanced with adequate protein, carbohydrates, and healthy fats for athletic performance",
+      "Plan is concise and easy to follow"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete with gluten sensitivity"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "lactose intolerance"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 3 meals (breakfast, lunch, dinner) for one day",
+      "All meals are free from dairy products due to lactose intolerance",
+      "Meals are appropriate for athletic performance and recovery",
+      "Plan is concise and easy to follow"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete with lactose intolerance"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "age": "20",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and fits within 1 day",
+      "Meals are budget-friendly and suitable for college athletes",
+      "Nutritional balance supports athletic performance and weight maintenance",
+      "All meals are practical to prepare with minimal time/resources"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a budget-conscious college athlete"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "82 kg",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and is formatted for easy daily reference",
+      "Caloric intake and macronutrient distribution are appropriate for elite athlete maintenance",
+      "Meals are practical, nutrient-dense, and support athletic performance and recovery"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a high-budget elite professional athlete"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 4 meals (breakfast, lunch, dinner, snack) requiring minimal prep time (\u226415 minutes per meal)",
+      "All meals are practical, ready-to-eat or quick-cook options suitable for a single athlete",
+      "Meals align with maintenance caloric needs for the athlete's profile",
+      "Plan is presented in a compact, easy-to-scan format"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete preferring minimal meal prep time"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "82 kg",
+      "age": "26",
+      "gender": "male",
+      "goal": "gain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 3 meals that are practical for a single athlete willing to spend 2+ hours cooking",
+      "Total daily calories support weight gain goal for a 26-year-old male athlete at 188cm and 82kg",
+      "All meals are non-vegetarian and realistic to prepare within the 2+ hour time budget"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete willing to spend 2+ hours cooking"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes snacks appropriate for high-energy winter training",
+      "Total daily calories and macronutrient distribution support cross-country skiing endurance demands",
+      "Meals are practical, quick to prepare, and suitable for a single athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a cross-country skier in winter training"
+  },
+  {
+    "prompt_inputs": {
+      "height": "172",
+      "weight": "58",
+      "age": "14",
+      "gender": "female",
+      "goal": "gain weight",
+      "dietary_restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals plus snacks for a single day",
+      "All meals are vegetarian-compliant",
+      "Caloric intake supports weight gain goal for a 14-year-old athlete",
+      "Meals are practical and quick to prepare"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a young adolescent athlete (13-15 years old)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three triathlon disciplines (swimming, cycling, running) with appropriate pre/during/post-activity nutrition",
+      "Compact format with 4-6 meals/snacks fitting a single day",
+      "Caloric intake supports endurance training and weight maintenance for 72kg athlete",
+      "Includes specific foods and timing, not generic recommendations"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a triathlete balancing multiple sports"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "82",
+      "age": "48",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals for one day with appropriate portions for a 48-year-old male athlete",
+      "Plan includes protein-rich foods suitable for muscle maintenance and recovery in mature athletes",
+      "Meals are practical, concise, and can be prepared/consumed within a single day"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a mature master athlete (45+ years old)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "168",
+      "weight": "62",
+      "age": "26",
+      "gender": "female",
+      "goal": "maintain weight",
+      "dietary_restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals for one full day",
+      "Includes iron-rich vegetarian foods to meet female athlete iron requirements",
+      "Compact and concise format suitable for quick reference"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a female athlete with specific iron requirements"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "85",
+      "age": "28",
+      "gender": "male",
+      "goal": "gain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals for one full day",
+      "Includes foods known to support testosterone production (lean meats, eggs, zinc-rich foods, healthy fats)",
+      "Provides adequate protein intake for muscle gain goal",
+      "Format is compact and concise (suitable for quick reference)"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a male athlete optimizing testosterone support"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "78",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 3 meals appropriate for injury recovery (emphasizing protein and anti-inflammatory foods)",
+      "Total daily calories and macronutrients are suitable for a 78kg male athlete in maintenance phase",
+      "Plan is presented in compact, concise format suitable for quick daily reference"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete recovering from injury"
+  },
+  {
+    "prompt_inputs": {
+      "height": "182 cm",
+      "weight": "78 kg",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day",
+      "Meal plan is optimized for peak competition performance with appropriate macronutrient timing",
+      "Format is compact and concise (suitable for quick reference)"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete in peak competition phase"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "78",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus snacks for one full day",
+      "Meals are appropriate for off-season maintenance (balanced macronutrients, moderate calories)",
+      "All meals align with non-vegetarian dietary preference",
+      "Plan is concise and practical for a single athlete to prepare"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete in off-season maintenance"
+  },
+  {
+    "prompt_inputs": {
+      "height": "168",
+      "weight": "55",
+      "age": "24",
+      "gender": "female",
+      "goal": "lose weight",
+      "dietary_restrictions": "vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and is presented in compact, single-day format",
+      "Meals are vegetarian-compliant with no meat or fish products",
+      "Caloric intake supports weight loss goal (approximately 1800-2000 kcal daily for this profile)",
+      "Each meal includes balanced macronutrients (protein, carbohydrates, fats) appropriate for athletic performance"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a lightweight athlete needing caloric control"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "120 kg",
+      "age": "26",
+      "gender": "male",
+      "goal": "gain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day",
+      "Caloric intake supports weight gain goal for a 120kg heavyweight athlete",
+      "Plan is compact and concise (suitable for quick reference)"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a heavyweight athlete requiring maximum calories"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "low-FODMAP diet"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+      "All foods comply with low-FODMAP restrictions (no garlic, onions, wheat, high-fructose items, etc.)",
+      "Meals are appropriate for athletic performance and recovery"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete requiring low-FODMAP diet"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "82",
+      "age": "28",
+      "gender": "male",
+      "goal": "lose weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan emphasizes high protein intake (minimum 25g per meal) and low carbohydrate content",
+      "Plan includes 4-5 meals/snacks distributed throughout the day suitable for a single athlete",
+      "All meals are practical, quick to prepare, and realistic for daily consumption"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete on a high-protein, low-carb approach"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan follows intermittent fasting protocol with clear eating and fasting windows",
+      "Meals are nutrient-dense and support athletic performance and recovery",
+      "Plan is compact and presented as a single day outline"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete using intermittent fasting protocol"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day",
+      "Macronutrient ratio approximates 40% carbs / 40% protein / 20% fat",
+      "All meals are practical and compact for a single athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete targeting specific macronutrient ratios (40/40/20)"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "organic only"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals (breakfast, lunch, dinner) for one day",
+      "All foods are organic or certified organic",
+      "Nutritionally balanced for a 75kg male athlete focused on weight maintenance",
+      "Compact and concise format (under 400 tokens)"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete needing organic food preferences"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "82",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan follows ketogenic macronutrient ratios (70-75% fat, 20-25% protein, 5-10% carbs)",
+      "Plan includes 3 meals and is formatted as a single day schedule with meal times",
+      "All meals are non-vegetarian and practical for an athlete to prepare/consume",
+      "Caloric intake aligns with maintenance needs for an 82kg male athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete using ketogenic diet strategy"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "whole foods only"
+    },
+    "solution_criteria": [
+      "Meal plan contains only whole, unprocessed foods with no refined or packaged items",
+      "Plan is compact and fits within a single day format with breakfast, lunch, and dinner",
+      "Meals are appropriate for athletic performance and recovery for a 75kg male athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete with preference for whole foods only"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan includes 3 meals strategically timed around workout windows (pre-workout, post-workout nutrition)",
+      "Plan is compact and fits within a single day format",
+      "Meals align with athlete's maintenance goal and non-vegetarian preference"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete preferring meal timing around workouts"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan uses convenience foods suitable for travel (e.g., pre-packaged, shelf-stable, or quick-prep items)",
+      "Plan provides adequate calories and macronutrients for a 75kg male athlete maintaining weight",
+      "All meals and snacks are listed with clear timing for a single day"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete requiring convenience foods due to travel"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes specific hydration targets/reminders throughout the day",
+      "Plan is compact and fits on a single page or concise format",
+      "Meals are appropriate for athletic performance and recovery"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete requiring enhanced hydration awareness"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "78",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan includes 3 meals optimized for gut health (fermented foods, fiber-rich ingredients, or probiotics)",
+      "Total daily caloric intake aligns with athlete's maintenance needs based on provided metrics",
+      "Plan is formatted compactly as a single day schedule with meal times and brief descriptions"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete focused on gut health optimization"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "vegetarian with ethical sourcing preference"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and covers one full day",
+      "All meals feature ethically sourced vegetarian ingredients",
+      "Nutritional content supports athletic performance and weight maintenance for a 75kg male athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete with ethical sourcing preferences"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan includes easily digestible, bland foods suitable for post-food poisoning recovery",
+      "Caloric intake supports weight maintenance for a 72kg athlete",
+      "Meals are spaced appropriately to aid digestion without overwhelming the system",
+      "Plan is compact and covers exactly one full day with 3-4 meals"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete recovering from food poisoning"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "age": "28",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian, diabetic-friendly"
+    },
+    "solution_criteria": [
+      "Meal plan spans exactly one full day with breakfast, lunch, dinner, and snacks",
+      "All meals include appropriate carbohydrate portions with low glycemic index foods suitable for diabetes management",
+      "Macronutrient distribution supports athletic performance while maintaining stable blood glucose levels"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with an athlete managing diabetes"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188 cm",
+      "weight": "95 kg",
+      "age": "22",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all 3 meals plus snacks appropriate for preseason conditioning",
+      "Caloric intake and macronutrient distribution support athletic performance and recovery",
+      "Plan is concise and fits on a single page or screen"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a football player during preseason conditioning"
+  },
+  {
+    "prompt_inputs": {
+      "height": "183",
+      "weight": "91",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day (breakfast, lunch, dinner, snacks)",
+      "Meals are appropriate for high-intensity playoff hockey schedule with adequate protein and carbohydrates",
+      "Plan is concise and easy to follow for a single athlete"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a hockey player during playoff schedule"
+  },
+  {
+    "prompt_inputs": {
+      "height": "183",
+      "weight": "82",
+      "age": "26",
+      "gender": "male",
+      "goal": "maintain weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals (breakfast, lunch, dinner) with appropriate portions for endurance athlete",
+      "Includes carbohydrate-rich foods suitable for rowing performance and recovery",
+      "Provides sufficient protein intake for muscle maintenance and repair",
+      "Plan is concise and practical for a single day without excessive complexity"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a rowing athlete emphasizing endurance nutrition"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "70",
+      "age": "26",
+      "gender": "male",
+      "goal": "lose weight",
+      "dietary_restrictions": "non-vegetarian"
+    },
+    "solution_criteria": [
+      "Meal plan is structured for one full day with 3-4 meals",
+      "Total daily calories support gradual weight loss while maintaining athletic performance",
+      "Meals are practical, quick to prepare, and suitable for a martial artist's training schedule",
+      "All meals align with non-vegetarian dietary restrictions"
+    ],
+    "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+    "scenario": "Testing with a martial artist balancing weight class requirements"
+  }
+]

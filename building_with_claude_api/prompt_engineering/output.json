@@ -1,0 +1,71 @@
+[
+  {
+    "output": "# 7-Day Muscle Building Meal Plan\n**For: 26-year-old Male Athlete | 180cm | 88kg**\n\n---\n\n## Nutritional Targets\n- **Daily Calories:** 3,200-3,500 kcal\n- **Protein:** 160-180g (1.8-2g per kg bodyweight)\n- **Carbs:** 400-450g (4.5-5g per kg bodyweight)\n- **Fats:** 90-110g (1g per kg bodyweight)\n\n---\n\n## MONDAY\n\n**Breakfast**\n- 4 whole eggs + 2 egg whites scrambled\n- 1 cup oatmeal with banana\n- 1 tbsp almond butter\n- *Calories: 650 | P: 28g | C: 65g | F: 22g*\n\n**Mid-Morning Snack**\n- Greek yogurt (200g) with granola and berries\n- *Calories: 280 | P: 20g | C: 35g | F: 5g*\n\n**Lunch**\n- 200g grilled chicken breast\n- 1.5 cups brown rice\n- Steamed broccoli with olive oil\n- *Calories: 720 | P: 48g | C: 85g | F: 12g*\n\n**Pre-Workout**\n- Rice cakes (2) with honey\n- *Calories: 220 | P: 2g | C: 52g | F: 0g*\n\n**Post-Workout**\n- Protein shake: 40g whey protein, 1 banana, 1 cup whole milk\n- *Calories: 380 | P: 45g | C: 35g | F: 8g*\n\n**Dinner**\n- 180g lean ground beef (93/7)\n- 200g sweet potato\n- Mixed green salad with olive oil dressing\n- *Calories: 550 | P: 38g | C: 55g | F: 18g*\n\n**Daily Total: 3,200 | P: 181g | C: 327g | F: 65g**\n\n---\n\n## TUESDAY\n\n**Breakfast**\n- 2 cups whole grain cereal\n- 1 cup whole milk\n- 1 medium apple\n- 2 tbsp peanut butter\n- *Calories: 620 | P: 22g | C: 70g | F: 24g*\n\n**Mid-Morning Snack**\n- Cottage cheese (200g) with pineapple\n- *Calories: 240 | P: 28g | C: 20g | F: 3g*\n\n**Lunch**\n- 200g salmon fillet\n- 1.5 cups jasmine rice\n- Asparagus with lemon\n- *Calories: 750 | P: 42g | C: 85g | F: 18g*\n\n**Pre-Workout**\n- Banana with 1 tbsp honey\n- *Calories: 150 | P: 1g | C: 38g | F: 0g*\n\n**Post-Workout**\n- Protein shake: 40g whey, 1 cup berries, 1 cup whole milk\n- *Calories: 360 | P: 42g | C: 38g | F: 8g*\n\n**Dinner**\n- 180g turkey breast\n- 200g white potato\n- Roasted vegetables with olive oil\n- *Calories: 520 | P: 45g | C: 52g | F: 12g*\n\n**Daily Total: 3,240 | P: 180g | C: 303g | F: 65g**\n\n---\n\n## WEDNESDAY\n\n**Breakfast**\n- Pancakes (3) with 2 tbsp maple syrup\n- 2 tbsp almond butter\n- 1 cup whole milk\n- *Calories: 680 | P: 24g | C: 75g | F: 26g*\n\n**Mid-Morning Snack**\n- Protein bar + banana\n- *Calories: 320 | P: 20g |",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "88",
+        "age": "26",
+        "gender": "male",
+        "goal": "build muscle and strength",
+        "dietary_restrictions": "none"
+      },
+      "solution_criteria": [
+        "Meal plan contains exactly 4-5 meals spread throughout the day",
+        "Total daily protein is 150g or higher",
+        "Includes specific pre-workout and post-workout meal recommendations",
+        "Plan is presented in compact, concise format suitable for one day"
+      ],
+      "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) needing protein-dense meals (150g+ protein) spread across 4-5 meals with specific pre/post-workout nutrition"
+    },
+    "score": 3,
+    "reasoning": "While the solution demonstrates strong nutritional knowledge and includes all mandatory requirements (daily calories, macros, specific foods/portions, pre/post-workout meals), it fundamentally fails the primary task requirement. The task explicitly asks for a 'compact, concise 1 day meal plan' but the solution provides a 7-day plan that is incomplete. Additionally, the meal frequency (6 meals per day) exceeds the 4-5 meal criterion. The incomplete presentation (cuts off mid-Wednesday) further undermines the solution's quality. These are not minor issues\u2014they represent a failure to follow core task instructions."
+  },
+  {
+    "output": "# Marathon Training Meal Plan for 28-Year-Old Male Athlete\n\n## Athlete Profile & Caloric Needs\n- **Height:** 182 cm | **Weight:** 68 kg | **Age:** 28\n- **Estimated Daily Caloric Needs:** 2,800-3,200 calories (depending on training intensity)\n- **Macronutrient Targets:**\n  - Carbohydrates: 55-60% (385-480g)\n  - Protein: 15-20% (105-160g)\n  - Fat: 20-25% (62-89g)\n\n---\n\n## 7-Day Marathon Training Meal Plan\n\n### **MONDAY** (Moderate Training Day)\n\n**Breakfast (7:00 AM)**\n- 2 cups oatmeal with banana and honey\n- 2 eggs (scrambled)\n- 1 slice whole wheat toast with almond butter\n- Orange juice (8 oz)\n- *Calories: ~650 | Carbs: 85g | Protein: 20g*\n\n**Mid-Morning Snack (10:00 AM)**\n- Greek yogurt (200g) with granola and berries\n- *Calories: ~250 | Carbs: 35g | Protein: 15g*\n\n**Lunch (1:00 PM)**\n- Grilled chicken breast (150g)\n- Brown rice (1.5 cups cooked)\n- Steamed broccoli with olive oil\n- Side salad with vinaigrette\n- *Calories: ~650 | Carbs: 75g | Protein: 40g*\n\n**Pre-Workout Snack (4:00 PM)**\n- Energy bar + banana\n- *Calories: ~250 | Carbs: 50g | Protein: 8g*\n\n**Dinner (7:00 PM)**\n- Lean ground turkey (150g)\n- Whole wheat pasta (1.5 cups cooked)\n- Marinara sauce with vegetables\n- Garlic bread (1 slice)\n- *Calories: ~700 | Carbs: 80g | Protein: 35g*\n\n**Evening Snack (9:00 PM)**\n- Cottage cheese (150g) with pineapple\n- *Calories: ~150 | Carbs: 20g | Protein: 20g*\n\n**Daily Total: ~2,650 calories | Carbs: 345g | Protein: 138g | Fat: 65g**\n\n---\n\n### **TUESDAY** (Long Run Day - Carb Loading)\n\n**Breakfast (7:00 AM)**\n- 3 cups oatmeal with maple syrup and raisins\n- 2 slices whole wheat toast with jam\n- 2 scrambled eggs\n- Apple juice (8 oz)\n- *Calories: ~750 | Carbs: 120g | Protein: 22g*\n\n**Mid-Morning Snack (10:00 AM)**\n- Banana with peanut butter\n- Rice cakes (3)\n- *Calories: ~300 | Carbs: 50g | Protein: 10g*\n\n**Lunch (1:00 PM)**\n- Grilled salmon (120g)\n- Sweet potato (1 large, baked)\n- White rice (1 cup cooked)\n- Steamed asparagus\n- *Calories: ~700 | Carbs: 85g | Protein: 35g*\n\n**Pre-Run Snack (3:00 PM)**\n- Sports drink (16 oz) + energy gel\n- *Calories: ~200 | Carbs: 50g | Protein: 0g*\n\n**Post-Run Recovery (After run)**\n- Chocolate milk (16 oz)\n- Bagel with honey\n- *Calories: ~400 | Carbs: 80g | Protein: 15g*\n\n**Dinner (7:00 PM)**\n- Lean beef (120g)\n- White rice (1.5 cups cooked)\n- Roasted carrots and green beans\n- Dinner roll (1)\n- *Calories: ~700 | Car",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "182 cm",
+        "weight": "68 kg",
+        "age": "28",
+        "gender": "male",
+        "goal": "marathon training with carbohydrate loading",
+        "dietary_restrictions": "none"
+      },
+      "solution_criteria": [
+        "Meal plan totals 3000+ calories with carbohydrate emphasis (55-60% of total calories)",
+        "Includes 4-5 meals/snacks with strategic hydration timing around training",
+        "Compact format with specific portion sizes and timing",
+        "Realistic and practical for single athlete to prepare"
+      ],
+      "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+      "scenario": "Testing with a high-performance endurance athlete (marathon runner) requiring 3000+ daily calories with emphasis on carbohydrate loading and hydration timing"
+    },
+    "score": 5,
+    "reasoning": "The solution demonstrates strong nutritional knowledge and includes all mandatory elements (daily totals, macronutrient distribution, specific foods/portions/timing). However, it has critical deficiencies: (1) The task explicitly asks for a '1 day' meal plan, not 7 days, making the solution fundamentally misaligned with the request; (2) The solution is incomplete with Tuesday's dinner cut off, preventing verification of that day's totals; (3) Monday's total of 2,650 calories falls below the 3,000+ calorie requirement. While the format and approach are sound, the incomplete data and scope mismatch prevent a higher score."
+  },
+  {
+    "output": "# 7-Day Vegan Meal Plan for Soccer Performance\n**21-year-old Male Athlete | 178cm | 72kg**\n\n---\n\n## Nutritional Targets\n- **Calories:** ~2,800-3,000/day\n- **Protein:** 120-130g/day (1.7g per kg body weight)\n- **Carbs:** 380-420g/day (5-6g per kg for training days)\n- **Fat:** 70-80g/day\n- **Fiber:** 30-35g/day\n\n---\n\n## MONDAY\n\n**Breakfast**\n- Oatmeal with banana, berries, almond butter, and flax seeds\n- Plant-based protein shake (pea/hemp protein)\n- Orange juice\n\n**Mid-Morning Snack**\n- Hummus with carrot and celery sticks\n- Handful of almonds\n\n**Lunch**\n- Quinoa and black bean bowl\n- Roasted sweet potato and broccoli\n- Tahini dressing\n- Side salad with olive oil\n\n**Pre-Training Snack** (1-2 hours before)\n- Rice cakes with almond butter\n- Apple\n\n**Dinner**\n- Lentil and vegetable curry\n- Brown rice\n- Coconut milk-based sauce\n- Steamed spinach\n\n**Evening Snack**\n- Soy yogurt with granola\n\n---\n\n## TUESDAY\n\n**Breakfast**\n- Tofu scramble with turmeric, mushrooms, spinach\n- Whole grain toast with avocado\n- Fresh grapefruit\n\n**Mid-Morning Snack**\n- Protein energy balls (dates, nuts, seeds)\n- Herbal tea\n\n**Lunch**\n- Chickpea pasta with marinara sauce\n- Roasted zucchini and bell peppers\n- Mixed green salad\n\n**Pre-Training Snack**\n- Banana with peanut butter\n- Water with electrolytes\n\n**Dinner**\n- Tempeh stir-fry with broccoli, snap peas, carrots\n- Jasmine rice\n- Ginger-garlic sauce\n\n**Evening Snack**\n- Almond milk with chia seeds\n\n---\n\n## WEDNESDAY\n\n**Breakfast**\n- Smoothie bowl: plant-based milk, protein powder, banana, berries\n- Topped with granola, coconut, and hemp seeds\n- Whole grain toast\n\n**Mid-Morning Snack**\n- Trail mix (almonds, cashews, raisins, dark chocolate)\n- Pear\n\n**Lunch**\n- Falafel wrap with tahini sauce\n- Hummus, lettuce, tomato, cucumber\n- Side of tabbouleh salad\n\n**Pre-Training Snack**\n- Dates and walnuts\n- Sports drink\n\n**Dinner**\n- Lentil bolognese over whole wheat pasta\n- Steamed broccoli\n- Garlic bread (vegan)\n\n**Evening Snack**\n- Soy yogurt with berries\n\n---\n\n## THURSDAY\n\n**Breakfast**\n- Buckwheat pancakes with maple syrup\n- Fresh strawberries and blueberries\n- Side of turkey sausage alternative\n\n**Mid-Morning Snack**\n- Protein bar (vegan)\n- Banana\n\n**Lunch**\n- Buddha bowl: quinoa, roasted chickpeas, sweet potato, kale, tahini dressing\n- Sliced avocado\n- Pumpkin seeds\n\n**Pre-Training Snack**\n- Rice cakes with almond butter\n- Mango\n\n**Dinner**\n- Black bean and vegetable tacos (corn tortillas)\n- Guacamole, salsa, shredded cabbage\n- Brown rice on the side\n\n**Evening Snack**\n- Almond butter on apple slices\n\n---\n\n## FRIDAY\n\n**Breakfast**\n- Chia seed pudding (coconut milk, vanilla)\n- Topped with granola and fresh fruit\n- Whole grain toast with peanut butter\n\n**Mid-Morning Snack**\n- Hummus with bell pepper strips\n- Handful of sunflower seeds\n\n**Lunch**\n- Lentil soup with vegetables\n- Whole",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "72",
+        "age": "21",
+        "gender": "male",
+        "goal": "maintain performance and muscle during soccer season",
+        "dietary_restrictions": "vegan"
+      },
+      "solution_criteria": [
+        "Includes complete protein sources at each meal (legumes, tofu, nuts, seeds, grains) to meet amino acid requirements",
+        "Provides iron-rich foods with vitamin C pairing for absorption and specifies supplementation guidance",
+        "Distributes carbohydrates strategically around training time for energy and recovery",
+        "Meal plan is concise and fits within one day format"
+      ],
+      "task_description": "Write a compact, cincise 1 day meal plan for single athlete",
+      "scenario": "Testing with a sport-specific dietary restriction scenario (vegan soccer player) requiring complete protein sources, iron supplementation guidance, and balanced micronutrient timing around training"
+    },
+    "score": 3,
+    "reasoning": "The solution fails multiple mandatory requirements. The task explicitly requests a '1 day meal plan' but provides a multi-day plan (5+ days). More critically, the solution provides nutritional targets but never calculates or displays the actual daily caloric total or macronutrient distribution for any single day\u2014a mandatory requirement. Portions lack specificity, making verification impossible. While the solution demonstrates good nutritional knowledge (complete proteins, strategic carb timing), it fundamentally misses the assignment scope and fails to deliver the required quantitative data. The incomplete Friday entry further undermines usability."
+  }
+]
